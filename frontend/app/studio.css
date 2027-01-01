@@ -1,0 +1,470 @@
+body:has(.hero) {
+  background: linear-gradient(
+    180deg,
+    #100b36 0,
+    #1b1146 590px,
+    #0b0b20 1030px,
+    #090b19 1450px
+  );
+}
+body:has(.hero) header {
+  height: 0;
+  overflow: visible;
+  background: none;
+  border: 0;
+}
+body:has(.hero) header > .wrap {
+  position: relative;
+  top: 18px;
+  width: min(88%, 1370px);
+  min-height: 74px;
+  padding-inline: 26px;
+  background: linear-gradient(120deg, #2c185fc7, #201650e0);
+  border: 1px solid #ad91ff4a;
+  border-radius: 22px;
+  box-shadow: 0 12px 42px #09052536;
+  backdrop-filter: blur(15px);
+}
+body:has(.hero) header .btn {
+  background: linear-gradient(110deg, #8835ed, #6521c0);
+  border: 1px solid #bc8aff66;
+  border-radius: 13px;
+}
+body:has(.hero) nav {
+  color: #ebe4ff;
+}
+.hero {
+  border: none;
+  background:
+    radial-gradient(ellipse 42% 36% at 35% 66%, #c575e45e, transparent 99%),
+    radial-gradient(
+      ellipse 57% 56% at 19% 45%,
+      #643295 0%,
+      #392073 43%,
+      transparent 97%
+    ),
+    radial-gradient(ellipse 40% 67% at 86% 73%, #371878, transparent),
+    linear-gradient(#100b36, #211151 78%, #191036);
+}
+.hero:before {
+  inset: -20px;
+  filter: blur(12px);
+  opacity: 0.53;
+  background: url("/prints/sky.webp") center 38% / cover no-repeat;
+  mask-image: linear-gradient(90deg, black 20%, #000b 54%, transparent 80%);
+}
+.studio:before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(circle, #fff9 0.7px, transparent 1.3px) 1px 2px/79px 97px,
+    radial-gradient(circle, #76ceff99 1px, transparent 2px) 23px 48px/139px
+      131px;
+  mask-image: radial-gradient(ellipse at 29% 48%, black, transparent 74%);
+}
+.hero:after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  height: 29%;
+  background: linear-gradient(176deg, transparent, #d080ff0f 46%, #110a30b8);
+  z-index: -1;
+}
+.heroInner {
+  width: min(91%, 1500px);
+  padding-top: 96px;
+  grid-template-columns: 31% 69%;
+  min-height: 0;
+}
+.pitch {
+  padding: 40px 0 70px;
+}
+.pitch .kicker {
+  color: #e1cbff;
+}
+.pitch h1 {
+  font-size: clamp(76px, 7.3vw, 124px);
+  line-height: 1.13;
+  letter-spacing: -4px;
+  margin-block: 24px;
+}
+.pitch em {
+  display: block;
+  font-size: clamp(29px, 2.95vw, 48px);
+  line-height: 1.6;
+  letter-spacing: -1.3px;
+  background-image: linear-gradient(97deg, #57edff, #c1abff 52%, #ff85cd);
+  margin-top: 9px;
+}
+.pitch p {
+  font-size: clamp(15px, 1.18vw, 19px);
+  color: #e1d8f6;
+  max-width: 370px;
+}
+.pitch .line {
+  gap: 19px;
+  flex-wrap: wrap;
+}
+.pitch .btn {
+  background: linear-gradient(105deg, #9d4bfd, #6117c7);
+  border: 1px solid #c88eff88;
+  border-radius: 13px;
+  box-shadow:
+    0 10px 32px #5712d557,
+    inset 0 1px #fff2;
+  min-height: 54px;
+  min-width: 190px;
+}
+.pitch .textLink {
+  font-size: 14px;
+  color: #e8dcff;
+}
+.pitch .textLink:hover {
+  color: var(--cyan);
+}
+.studio {
+  height: clamp(500px, 39vw, 668px);
+}
+.viewport {
+  inset: -1% -2% 1% -3%;
+}
+.viewport canvas {
+  width: 100%;
+  height: 100%;
+}
+.sceneLabel {
+  top: auto;
+  bottom: 5%;
+  left: 3%;
+  font-size: 12px;
+  font-weight: 400;
+  color: #e6dcff;
+  letter-spacing: 0;
+  gap: 6px;
+}
+.sceneLabel button {
+  pointer-events: auto;
+  font-size: 12px;
+  background: #210e46aa;
+  border-radius: 20px;
+  min-height: 36px;
+  padding: 5px 14px;
+}
+.controls {
+  bottom: 1%;
+  left: 50%;
+  background: #170b38d9;
+  box-shadow:
+    0 8px 26px #14062e42,
+    inset 0 1px #ffffff16;
+  backdrop-filter: blur(15px);
+  border-color: #d4b7ff44;
+}
+.studioTools {
+  position: absolute;
+  bottom: 1%;
+  right: 1%;
+  display: flex;
+  gap: 6px;
+}
+.studioTools button {
+  background: #1c103eaa;
+  border: 1px solid #ffffff30;
+  border-radius: 50%;
+  width: 44px;
+  padding: 0;
+}
+.studioTools button:hover,
+.controls button:hover {
+  background: #ffffff19;
+  color: white;
+}
+.studio:fullscreen {
+  background: radial-gradient(ellipse at 45% 52%, #6442a8, #170d3a 72%);
+  width: 100vw;
+  height: 100dvh;
+}
+.studio:fullscreen .viewport {
+  inset: 5% 0 9%;
+}
+.studio:fullscreen .sceneLabel {
+  top: 2%;
+  bottom: auto;
+  left: 2%;
+}
+.studio:fullscreen .sceneShop {
+  top: 2%;
+}
+.studio:fullscreen .controls,
+.studio:fullscreen .studioTools {
+  bottom: 2%;
+}
+.shortcuts {
+  width: min(88%, 1370px);
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  padding-top: 23px;
+}
+.shortcuts a {
+  --tone: #b883ff;
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  padding: 23px 18px;
+  min-height: 115px;
+  border: 1px solid #c69aff36;
+  border-radius: 18px;
+  background:
+    radial-gradient(
+      ellipse at right bottom,
+      color-mix(in srgb, var(--tone) 18%, transparent),
+      transparent 72%
+    ),
+    #241a4d;
+  transition: 0.3s;
+}
+.shortcuts a:nth-child(2) {
+  --tone: #ffb35b;
+}
+.shortcuts a:nth-child(3) {
+  --tone: #55ceff;
+}
+.shortcuts a:nth-child(4) {
+  --tone: #ff7bc5;
+}
+.shortcuts a:hover {
+  border-color: var(--tone);
+  transform: translateY(-5px);
+  color: white;
+}
+.shortcuts span {
+  display: grid;
+  place-items: center;
+  width: 54px;
+  height: 54px;
+  border: 1px solid #ffffff30;
+  flex: none;
+  border-radius: 16px;
+  color: var(--tone);
+  background: color-mix(in srgb, var(--tone) 14%, transparent);
+  box-shadow: inset 0 2px 5px #ffffff16;
+  transition: transform 0.3s;
+}
+.shortcuts a:hover span {
+  transform: rotate(7deg) scale(1.06);
+}
+.shortcuts small {
+  display: block;
+  color: #c8c0e1;
+  font-size: 13px;
+}
+.shortcuts a > svg {
+  margin-inline-start: auto;
+  color: #baa6de;
+}
+@media (max-width: 1200px) {
+  .sceneLabel:has(button) {
+    top: 2%;
+    bottom: auto;
+  }
+  .shortcuts a {
+    padding: 14px;
+    gap: 10px;
+  }
+  .shortcuts a > svg {
+    display: none;
+  }
+  .shortcuts span {
+    width: 43px;
+    height: 45px;
+  }
+  .sceneLabel {
+    left: 0;
+  }
+  .sceneLabel:not(:has(button)) {
+    display: none;
+  }
+  .pitch .line {
+    gap: 12px;
+  }
+  .pitch .btn {
+    min-width: 0;
+    padding-inline: 15px;
+  }
+  .heroInner {
+    grid-template-columns: 34% 66%;
+  }
+}
+@media (max-width: 980px) {
+  .shortcuts {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .heroInner {
+    grid-template-columns: 35% 65%;
+  }
+  .pitch h1 {
+    font-size: 62px;
+  }
+  .pitch em {
+    font-size: 26px;
+  }
+  .pitch {
+    padding: 46px 0;
+  }
+  .studio {
+    height: 420px;
+  }
+  .pitch .textLink {
+    font-size: 13px;
+  }
+  .pitch .line {
+    margin-top: 17px;
+  }
+  .controls {
+    bottom: 1%;
+  }
+  .sceneLabel:has(button) {
+    display: block;
+    bottom: auto;
+    top: 2%;
+    left: 0;
+  }
+}
+@media (max-width: 740px) {
+  .studioTools,
+  .studio:fullscreen .studioTools {
+    bottom: auto;
+    top: 20%;
+    right: 0;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .studioTools button {
+    width: 36px;
+    min-height: 36px;
+  }
+  .controls button {
+    width: 36px;
+  }
+  .controls span {
+    min-width: 82px;
+  }
+  .studio .sceneLabel:has(button) {
+    top: 1%;
+    left: 0;
+    display: flex;
+  }
+  .sceneLabel button {
+    padding: 4px 8px;
+    font-size: 11px;
+    gap: 4px;
+  }
+  .studio .sceneShop {
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+  }
+  body:has(.hero) header > .wrap {
+    min-height: 61px;
+    top: 10px;
+    width: 94%;
+    padding-inline: 10px;
+    border-radius: 16px;
+  }
+  .heroInner {
+    padding-top: 72px;
+  }
+  .pitch {
+    padding: 25px 0 0;
+  }
+  .pitch h1 {
+    margin: 7px 0 9px;
+    font-size: 60px;
+  }
+  .pitch em {
+    font-size: 27px;
+    margin-top: 5px;
+  }
+  .pitch p {
+    font-size: 14px;
+    line-height: 1.85;
+  }
+  .pitch .kicker {
+    display: none;
+  }
+  .pitch .btn {
+    min-height: 45px;
+    padding: 8px 15px;
+  }
+  .studio {
+    height: clamp(295px, 77vw, 478px);
+  }
+  .viewport {
+    inset: -1% -4% 8%;
+  }
+  .controls {
+    bottom: 2%;
+  }
+  .shortcuts {
+    gap: 9px;
+    width: 92%;
+    padding-top: 14px;
+  }
+  .shortcuts a {
+    padding: 12px 8px;
+    gap: 7px;
+    min-height: 81px;
+    border-radius: 13px;
+  }
+  .shortcuts strong {
+    font-size: 14px;
+  }
+  .shortcuts small {
+    font-size: 11px;
+  }
+  .shortcuts span {
+    width: 35px;
+    height: 39px;
+    border-radius: 11px;
+  }
+  .shortcuts span svg {
+    width: 21px;
+  }
+  .hero {
+    background: radial-gradient(
+      ellipse at 37% 69%,
+      #7142a7,
+      #341965 42%,
+      #100b36 80%
+    );
+  }
+}
+.studioPreview {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: url("/prints/studio.webp") center/contain no-repeat;
+}
+.sceneShop {
+  position: absolute;
+  top: 5%;
+  right: 3%;
+  border: 1px solid #ffffff38;
+  border-radius: 22px;
+  background: #1b103ac9;
+  color: white;
+  font-size: 14px;
+  padding: 8px 15px;
+}
+@media (max-width: 740px) {
+  .sceneShop {
+    top: 2%;
+    right: 0;
+    font-size: 12px;
+    max-width: 54%;
+    padding: 6px 9px;
+  }
+}

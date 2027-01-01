@@ -1,0 +1,41 @@
+{
+  "name": "chapino-web",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --webpack",
+    "build": "next build --webpack",
+    "start": "next start",
+    "check": "tsc --noEmit",
+    "lint": "eslint app lib components tests",
+    "test": "tsx --test tests/*.test.tsx",
+    "e2e": "playwright test",
+    "generate": "openapi-typescript schema.json -o lib/schema.d.ts"
+  },
+  "dependencies": {
+    "@tanstack/react-query": "^5.90.0",
+    "framer-motion": "^12.25.0",
+    "gsap": "^3.14.0",
+    "json-bigint": "^1.0.0",
+    "lucide-react": "^0.562.0",
+    "next": "16.5.3",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-hook-form": "^7.68.0",
+    "three": "^0.182.0",
+    "zod": "^4.2.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@types/json-bigint": "^1",
+    "@types/node": "^24",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@types/three": "^0.182.0",
+    "eslint": "^9",
+    "eslint-config-next": "16.5.3",
+    "openapi-typescript": "^7.10.0",
+    "prettier": "^3.7.0",
+    "tsx": "^4.21.0",
+    "typescript": "~5.9.3"
+  }
+}
