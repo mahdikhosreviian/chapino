@@ -1,0 +1,29 @@
+CHAPINO — Studio asset credits
+
+CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+Downloaded from the Allen Institute for AI Objaverse collection. Original works:
+
+Plotter — 3Digit
+https://sketchfab.com/3d-models/plotter-a4ee869528764c4d9fa5cecf628fad95
+Mug — Godheim
+https://sketchfab.com/3d-models/mug-5198742f321a4cd4960dc7604f83891b
+T-shirt — Hyperrealitystudio
+https://sketchfab.com/3d-models/t-shirt-7c8a4dede482474fa5a74f24c6fc5e81
+Busy Card Deck — Gabriel.Braga
+https://sketchfab.com/3d-models/busy-card-deck-b0fd8b63cb764ea0b7b9bbbe59e1e96c
+Rubber wrist bands — DevinBrown
+https://sketchfab.com/3d-models/rubber-wrist-bands-60407a98754344cf8d23a33280a8af3a
+
+Changes: repacked GLB files, scene cleanup, texture optimization, sizing and
+orientation, adjusted materials, applied prints and animated paper feed.
+
+CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/
+Poly Haven models (selected meshes, repacked and retextured) and studio HDRI:
+https://polyhaven.com/a/office_notepads
+https://polyhaven.com/a/stationery_supplies
+https://polyhaven.com/a/binder_notebook
+https://polyhaven.com/a/cardboard_box_01
+https://polyhaven.com/a/studio_small_09
+
+Print artwork and background supplied in chapino-v2.zip, separate from the
+licenses of the original models. No endorsement by the authors is implied.

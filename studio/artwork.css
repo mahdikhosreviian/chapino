@@ -1,0 +1,35 @@
+.design { border: 0; margin: 0 0 18px; padding: 0; min-width: 0; }
+.design legend { padding: 0; font-size: 14px; font-weight: 700; margin-bottom: 6px; }
+.design-options { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.design-options label, .design-picker {
+  display: flex; align-items: center; gap: 8px; padding: 11px;
+  border: 1px solid #d2dce8; border-radius: 11px; cursor: pointer;
+}
+.design-options label:hover, .design-options label:has(:checked), .design-picker:hover {
+  color: var(--blue); border-color: var(--blue); background: #f1f6ff;
+}
+.design-options input[type=radio] {
+  width: 16px; height: 16px; accent-color: var(--blue); flex: none; margin: 0; padding: 0;
+}
+.design-panel, .design-details {
+  background: var(--soft); border-radius: 12px; margin-top: 9px; padding: 13px;
+}
+.design-panel textarea { margin-bottom: 7px; background: white; }
+.design-picker {
+  position: relative; overflow: hidden; justify-content: center; color: var(--blue);
+  border: 1px dashed #7598ee; background: white; margin-bottom: 7px;
+}
+.design-picker input[type=file] { position: absolute; inset: 0; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.design-picker:focus-within { outline: 3px solid #6098ff; outline-offset: 2px; }
+.design-selected, .design-file { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.design-file { font-size: 14px; flex: 1; }
+.design-file > div { min-width: 0; overflow-wrap: anywhere; }
+.design-file small { display: block; }
+.design-file img { width: 54px; height: 54px; border-radius: 7px; object-fit: contain; background: white; }
+.design-selected { margin-bottom: 10px; }
+.design-selected button { flex: none; background: white; }
+.design-details { margin: 14px 0; font-size: 14px; }
+.design-details .design-file, .design-details p { margin: 6px 0 0; }
+@media (max-width: 880px) {
+  .design-options { grid-template-columns: 1fr; }
+}
