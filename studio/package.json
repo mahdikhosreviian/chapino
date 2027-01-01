@@ -1,0 +1,23 @@
+{
+  "name": "chapino-studio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test tools/fields.test.mjs",
+    "check:browser": "node tools/check.mjs && node tools/check-navigation.mjs && node tools/check-artwork.mjs && node tools/check-files.mjs && node tools/check-staff.mjs && node tools/check-contrast.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/vazirmatn": "^5.2.0",
+    "lucide-react": "^0.577.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "axe-core": "^4.14.1",
+    "playwright-core": "^1.66.1",
+    "vite": "^7.3.0"
+  }
+}
