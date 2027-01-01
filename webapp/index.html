@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f3efe6" />
+    <meta
+      name="description"
+      content="چاپینو — کاتالوگ محصولات چاپ، ثبت درخواست استعلام قیمت، مدیریت سفارش‌ها و فایل‌های طراحی."
+    />
+    <script>
+      (function () {
+        try {
+          var saved = window.localStorage.getItem("chapino.webapp.theme.v1");
+          if (saved === "dark" || saved === "light") {
+            document.documentElement.dataset.theme = saved;
+            document.documentElement.style.colorScheme = saved;
+            var meta = document.querySelector('meta[name="theme-color"]');
+            if (meta) meta.setAttribute("content", saved === "dark" ? "#0e1513" : "#f3efe6");
+          }
+        } catch (error) {
+          /* storage unavailable: default light theme applies */
+        }
+      })();
+    </script>
+    <title>چاپینو | استودیوی چاپ و تولید</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

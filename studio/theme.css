@@ -1,0 +1,53 @@
+:root[data-theme="dark"] {
+  --ink: #edf3ff;
+  --blue: #91b7ff;
+  --soft: #202e45;
+  --paper: #152238;
+  --line: #384962;
+  --muted: #b6c4d9;
+  --surface: #101d31;
+  --action: #2559d9;
+  background: #0b1424;
+  accent-color: var(--blue);
+
+  & header, & dialog, & dialog.login:hover, & .tile span, & .like,
+  & .viewer-controls button, & .sample svg, & .lightbox .icon, & .search-trigger kbd,
+  & .account-nav [aria-current], & .account-nav button:hover,
+  & .design-picker, & .design-selected button { background: var(--surface); border-color: var(--line); }
+  & .brand, & .eyebrow, & .viewer-controls button { color: var(--ink); }
+  & .search-trigger, & .search-trigger kbd, & .counter { color: var(--muted); }
+  & .search-trigger, & .result > svg, & .corporate, & .categories button:hover {
+    background: var(--soft); border-color: var(--line);
+  }
+  & .theme-toggle { color: #ffd378; }
+  & .primary, & .bar .login, & .viewer-controls button:hover, & .tile:hover span svg,
+  & ::selection { background: var(--action); color: white; }
+  & .primary:hover, & .bar .login:hover { background: #3064e4; }
+  & dialog::backdrop { background: #020712b8; }
+  & dialog :is(input:not([type=checkbox]), textarea, select), & .finder input {
+    background: #0b1424; color: var(--ink); border-color: #50637f;
+  }
+  & input::placeholder, & textarea::placeholder { color: var(--muted); }
+  & .summary dl div, & .line, & .design-options label { border-color: var(--line); }
+  & .chips label:has(:checked), & .selected, & .badge, & .design-options label:hover,
+  & .design-options label:has(:checked), & .design-picker:hover,
+  & .account-card:has(.address-choice :checked) { background: #203b65; color: #c2daff; }
+  & .success, & .approved, & .done article > svg { background: #123e39; color: #87efd1; }
+  & [role=alert] { background: #48222e; color: #ffb9bd; }
+  & sup, & .account-main .danger, & :is(.like,.icon)[aria-pressed=true] { color: #ff978c; }
+}
+
+@media (max-width: 1300px) {
+  .bar .search-trigger span, .bar .search-trigger kbd { display: none; }
+  .bar .search-trigger { min-width: 0; padding: 6px; }
+}
+@media (max-width: 440px) {
+  .bar .actions { gap: 0; }
+  .bar .icon { width: 34px; }
+  .bar .login svg { display: none; }
+}
+@media (max-width: 370px) {
+  .bar .brand { font-size: 21px; gap: 2px; }
+  .bar .brand svg { width: 24px; }
+  .bar .icon { width: 30px; }
+}
