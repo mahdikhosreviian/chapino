@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="محصولات چاپی را مقایسه کنید، طرح خود را بفرستید یا از چاپینو طراحی بخواهید. از استعلام قیمت تا تحویل سفارش را آنلاین پیگیری کنید." />
+    <meta name="theme-color" content="#101d36" />
+    <script>
+      let theme;
+      try { theme = localStorage.getItem('chapino.theme'); } catch {}
+      if (theme === 'dark' || (theme !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches)) {
+        document.documentElement.dataset.theme = 'dark';
+        document.documentElement.style.colorScheme = 'dark';
+      }
+    </script>
+    <link rel="icon" href="/brand.svg" type="image/svg+xml" />
+    <title>چاپینو | سفارش چاپ آنلاین</title>
+  </head>
+  <body style="margin: 0">
+    <div id="root"></div>
+    <script type="module" src="/src.jsx"></script>
+  </body>
+</html>

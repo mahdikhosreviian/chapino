@@ -1,0 +1,13 @@
+footer a.staff-link:not(.brand) {
+  margin: 0;
+  padding: 8px 14px;
+  min-height: 44px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  color: var(--ink);
+  font-size: 14px;
+}
+footer a.staff-link:hover {
+  color: var(--blue);
+  background: var(--soft);
+}
