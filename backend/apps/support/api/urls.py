@@ -1,0 +1,107 @@
+from django.urls import path
+
+from .views import (
+    CustomerConversationDetailView,
+    CustomerConversationListCreateView,
+    CustomerConversationMessageListCreateView,
+    CustomerTicketDetailView,
+    CustomerTicketListCreateView,
+    CustomerTicketMessageListCreateView,
+    StaffConversationDetailView,
+    StaffConversationListView,
+    StaffConversationMessageListCreateView,
+    StaffModerationActionCreateView,
+    StaffModerationEventListView,
+    StaffTicketDetailView,
+    StaffTicketListView,
+    StaffTicketMessageListCreateView,
+    SupportAttachmentDownloadView,
+    SupportAttachmentUploadView,
+    SupportModerationReportCreateView,
+)
+
+app_name = "support_api"
+
+urlpatterns = [
+    path("tickets/", CustomerTicketListCreateView.as_view(), name="ticket-list-create"),
+    path(
+        "tickets/<uuid:pk>/",
+        CustomerTicketDetailView.as_view(),
+        name="ticket-detail",
+    ),
+    path(
+        "tickets/<uuid:ticket_pk>/messages/",
+        CustomerTicketMessageListCreateView.as_view(),
+        name="ticket-messages",
+    ),
+    path(
+        "conversations/",
+        CustomerConversationListCreateView.as_view(),
+        name="conversation-list-create",
+    ),
+    path(
+        "conversations/<uuid:pk>/",
+        CustomerConversationDetailView.as_view(),
+        name="conversation-detail",
+    ),
+    path(
+        "conversations/<uuid:conversation_pk>/messages/",
+        CustomerConversationMessageListCreateView.as_view(),
+        name="conversation-messages",
+    ),
+    path(
+        "messages/<uuid:pk>/attachments/",
+        SupportAttachmentUploadView.as_view(),
+        name="attachment-upload",
+    ),
+    path(
+        "attachments/<uuid:pk>/download/",
+        SupportAttachmentDownloadView.as_view(),
+        name="attachment-download",
+    ),
+    path(
+        "moderation/reports/",
+        SupportModerationReportCreateView.as_view(),
+        name="moderation-report-create",
+    ),
+    path(
+        "admin/tickets/",
+        StaffTicketListView.as_view(),
+        name="staff-ticket-list",
+    ),
+    path(
+        "admin/tickets/<uuid:pk>/",
+        StaffTicketDetailView.as_view(),
+        name="staff-ticket-detail",
+    ),
+    path(
+        "admin/tickets/<uuid:ticket_pk>/messages/",
+        StaffTicketMessageListCreateView.as_view(),
+        name="staff-ticket-messages",
+    ),
+    path(
+        "admin/conversations/",
+        StaffConversationListView.as_view(),
+        name="staff-conversation-list",
+    ),
+    path(
+        "admin/conversations/<uuid:pk>/",
+        StaffConversationDetailView.as_view(),
+        name="staff-conversation-detail",
+    ),
+    path(
+        "admin/conversations/<uuid:conversation_pk>/messages/",
+        StaffConversationMessageListCreateView.as_view(),
+        name="staff-conversation-messages",
+    ),
+    path(
+        "admin/moderation/",
+        StaffModerationEventListView.as_view(),
+        name="staff-moderation-list",
+    ),
+    path(
+        "admin/moderation/actions/",
+        StaffModerationActionCreateView.as_view(),
+        name="staff-moderation-action",
+    ),
+]

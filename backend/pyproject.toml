@@ -1,0 +1,20 @@
+[tool.pytest.ini_options]
+DJANGO_SETTINGS_MODULE = "config.settings.test"
+pythonpath = ["."]
+testpaths = ["tests"]
+python_files = ["test_*.py", "*_tests.py"]
+addopts = "-ra --strict-markers"
+filterwarnings = ["default"]
+
+[tool.coverage.run]
+source = ["apps", "config"]
+omit = [
+    "*/migrations/*",
+    "*/tests/*",
+    "config/settings/test.py",
+]
+branch = true
+
+[tool.coverage.report]
+show_missing = true
+skip_covered = true
