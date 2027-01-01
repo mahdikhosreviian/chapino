@@ -1,0 +1,115 @@
+from django.urls import path
+
+from .views import (
+    CustomerAddressDetailView,
+    CustomerAddressListCreateView,
+    CustomerMeView,
+    CustomerSelfContactDetailView,
+    CustomerSelfContactListCreateView,
+    SelfOrganizationListView,
+    SelfOrganizationMemberListView,
+    StaffActivityListView,
+    StaffContactDetailView,
+    StaffContactListCreateView,
+    StaffCreditAccountView,
+    StaffCustomerDetailView,
+    StaffCustomerListView,
+    StaffDiscountDetailView,
+    StaffDiscountListCreateView,
+    StaffNoteDetailView,
+    StaffNoteListCreateView,
+    StaffTagDetailView,
+    StaffTagListCreateView,
+)
+
+app_name = "customers_api"
+
+urlpatterns = [
+    path("me/", CustomerMeView.as_view(), name="me"),
+    path(
+        "me/addresses/",
+        CustomerAddressListCreateView.as_view(),
+        name="addresses",
+    ),
+    path(
+        "me/addresses/<uuid:pk>/",
+        CustomerAddressDetailView.as_view(),
+        name="address-detail",
+    ),
+    path(
+        "me/contacts/",
+        CustomerSelfContactListCreateView.as_view(),
+        name="self-contact-list-create",
+    ),
+    path(
+        "me/contacts/<uuid:pk>/",
+        CustomerSelfContactDetailView.as_view(),
+        name="self-contact-detail",
+    ),
+    path(
+        "me/organizations/",
+        SelfOrganizationListView.as_view(),
+        name="self-organization-list",
+    ),
+    path(
+        "me/organizations/<uuid:organization_pk>/members/",
+        SelfOrganizationMemberListView.as_view(),
+        name="self-organization-members",
+    ),
+    path("", StaffCustomerListView.as_view(), name="staff-list"),
+    path(
+        "<uuid:customer_pk>/contacts/",
+        StaffContactListCreateView.as_view(),
+        name="staff-contact-list-create",
+    ),
+    path(
+        "<uuid:customer_pk>/contacts/<uuid:pk>/",
+        StaffContactDetailView.as_view(),
+        name="staff-contact-detail",
+    ),
+    path(
+        "<uuid:customer_pk>/notes/",
+        StaffNoteListCreateView.as_view(),
+        name="staff-note-list-create",
+    ),
+    path(
+        "<uuid:customer_pk>/notes/<uuid:pk>/",
+        StaffNoteDetailView.as_view(),
+        name="staff-note-detail",
+    ),
+    path(
+        "<uuid:customer_pk>/tags/",
+        StaffTagListCreateView.as_view(),
+        name="staff-tag-list-create",
+    ),
+    path(
+        "<uuid:customer_pk>/tags/<uuid:pk>/",
+        StaffTagDetailView.as_view(),
+        name="staff-tag-detail",
+    ),
+    path(
+        "<uuid:customer_pk>/discounts/",
+        StaffDiscountListCreateView.as_view(),
+        name="staff-discount-list-create",
+    ),
+    path(
+        "<uuid:customer_pk>/discounts/<uuid:pk>/",
+        StaffDiscountDetailView.as_view(),
+        name="staff-discount-detail",
+    ),
+    path(
+        "<uuid:customer_pk>/activities/",
+        StaffActivityListView.as_view(),
+        name="staff-activity-list",
+    ),
+    path(
+        "<uuid:customer_pk>/credit-account/",
+        StaffCreditAccountView.as_view(),
+        name="staff-credit-account",
+    ),
+    path(
+        "<uuid:pk>/",
+        StaffCustomerDetailView.as_view(),
+        name="staff-detail",
+    ),
+]

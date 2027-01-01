@@ -1,0 +1,99 @@
+from django.urls import path
+
+from .views import (
+    DeliveryConfirmationDetailView,
+    DeliveryConfirmationListView,
+    DeliveryDetailView,
+    DeliveryListView,
+    ShipmentCancelView,
+    ShipmentConfirmView,
+    ShipmentDetailView,
+    ShipmentDispatchView,
+    ShipmentFailView,
+    ShipmentInTransitView,
+    ShipmentListCreateView,
+    ShippingProviderDetailView,
+    ShippingProviderListCreateView,
+    ShippingRateDetailView,
+    ShippingRateListCreateView,
+)
+
+app_name = "delivery_api"
+
+urlpatterns = [
+    path(
+        "admin/shipping-providers/",
+        ShippingProviderListCreateView.as_view(),
+        name="staff-shipping-provider-list-create",
+    ),
+    path(
+        "admin/shipping-providers/<uuid:pk>/",
+        ShippingProviderDetailView.as_view(),
+        name="staff-shipping-provider-detail",
+    ),
+    path(
+        "admin/shipping-rates/",
+        ShippingRateListCreateView.as_view(),
+        name="staff-shipping-rate-list-create",
+    ),
+    path(
+        "admin/shipping-rates/<uuid:pk>/",
+        ShippingRateDetailView.as_view(),
+        name="staff-shipping-rate-detail",
+    ),
+    path(
+        "admin/shipments/",
+        ShipmentListCreateView.as_view(),
+        name="staff-shipment-list-create",
+    ),
+    path(
+        "admin/shipments/<uuid:pk>/",
+        ShipmentDetailView.as_view(),
+        name="staff-shipment-detail",
+    ),
+    path(
+        "admin/shipments/<uuid:pk>/cancel/",
+        ShipmentCancelView.as_view(),
+        name="staff-shipment-cancel",
+    ),
+    path(
+        "admin/shipments/<uuid:pk>/dispatch/",
+        ShipmentDispatchView.as_view(),
+        name="staff-shipment-dispatch",
+    ),
+    path(
+        "admin/shipments/<uuid:pk>/in-transit/",
+        ShipmentInTransitView.as_view(),
+        name="staff-shipment-in-transit",
+    ),
+    path(
+        "admin/shipments/<uuid:pk>/fail/",
+        ShipmentFailView.as_view(),
+        name="staff-shipment-fail",
+    ),
+    path(
+        "admin/shipments/<uuid:pk>/confirm/",
+        ShipmentConfirmView.as_view(),
+        name="staff-shipment-confirm",
+    ),
+    path(
+        "admin/deliveries/",
+        DeliveryListView.as_view(),
+        name="staff-delivery-list",
+    ),
+    path(
+        "admin/deliveries/<uuid:pk>/",
+        DeliveryDetailView.as_view(),
+        name="staff-delivery-detail",
+    ),
+    path(
+        "admin/delivery-confirmations/",
+        DeliveryConfirmationListView.as_view(),
+        name="staff-delivery-confirmation-list",
+    ),
+    path(
+        "admin/delivery-confirmations/<uuid:pk>/",
+        DeliveryConfirmationDetailView.as_view(),
+        name="staff-delivery-confirmation-detail",
+    ),
+]

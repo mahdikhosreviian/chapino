@@ -1,0 +1,39 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+!.env.staging.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.python-version
+
+# Django
+staticfiles/
+media/
+private_media/
+test_private_media/
+*.sqlite3
+
+# Tests and coverage
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Local PostgreSQL cluster and logs (never committed)
+.pgdata/
+.pg-server.log
+*.log
+
+# Tooling and OS
+/release/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
