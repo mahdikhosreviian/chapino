@@ -1,0 +1,32 @@
+.staff { min-height:100dvh; background:var(--paper); --panel:white; padding-bottom:36px }
+[data-theme=dark] .staff { --panel:var(--surface) }
+.staff h1 { font-size:26px; letter-spacing:-1px; margin:0 }
+.staff-entry,.staff-desk { display:grid; gap:24px; align-items:start; margin-top:42px }
+.staff-entry { max-width:960px; grid-template-columns:1fr 1fr; margin-top:8vh; align-items:stretch }
+.staff-cover { position:relative; overflow:hidden; border-radius:24px; background:#132341 }
+.staff-cover img { position:absolute; width:100%; height:100%; opacity:.65 }
+.staff-cover strong { position:absolute; inset:auto 0 0; padding:90px 8% 32px; color:white; font-size:24px; background:linear-gradient(transparent,#071835) }
+.staff-desk { grid-template-columns:220px minmax(0,1fr); max-width:1150px }
+.staff-box,.staff aside,.staff form { display:grid; gap:16px; min-width:0 }
+.staff-box,.staff aside { background:var(--panel); border:1px solid var(--line); border-radius:22px; padding:clamp(18px,3vw,36px); overflow-wrap:anywhere }
+.staff-box { grid-template-columns:minmax(0,1fr) }
+.staff-box > svg { color:var(--blue) }
+.staff-box :is(input,textarea) { display:block; width:100%; margin-top:5px; color:var(--ink); background:var(--paper); border:1px solid var(--line); border-radius:12px; padding:11px 14px }
+.staff-box :is(input,textarea)::placeholder { color:var(--muted) }
+.staff-box .tools { gap:18px; flex-wrap:wrap }
+.staff-box p { white-space:pre-wrap }
+.staff aside { gap:6px; padding:14px }
+.staff aside button,.staff aside small { padding:10px 14px; justify-content:start; border-radius:12px }
+.staff aside [aria-current],.staff aside button:hover,.staff-message { background:var(--soft); color:var(--blue) }
+.staff-message { padding:14px; border-radius:12px }
+.staff-row { text-align:right; justify-content:space-between; flex-wrap:wrap; padding-block:12px; border-bottom:1px solid var(--line) }
+.staff-row small { display:block; font-weight:400 }
+.staff button:disabled { opacity:.5; cursor:default }
+@media(max-width:760px){
+  .staff-entry,.staff-desk { grid-template-columns:minmax(0,1fr); margin-top:20px; gap:14px }
+  .staff-entry { max-width:470px }
+  .staff-cover { display:none }
+  .staff aside { display:flex; overflow:auto; white-space:nowrap; padding:8px }
+  .staff aside small { display:none }
+  .staff aside button { flex:none }
+}
